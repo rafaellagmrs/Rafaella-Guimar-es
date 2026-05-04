@@ -1,0 +1,1 @@
+DevOps é uma cultura e conjunto de práticas que une as equipes de desenvolvimento (Dev) e operações de TI (Ops) para acelerar a entrega de software com maior qualidade, segurança e confiabilidade. 
